@@ -12,7 +12,7 @@ st.caption("Pakia notes zako (PDF) pembeni au uliza swali lako moja kwa moja hap
 # 2. Unganisha na Gemini API
 API_KEY = os.environ.get("GEMINI_API_KEY") or st.secrets.get("GEMINI_API_KEY")
 
-client = genai.Client(api_key=GEMINI_API_KEY)
+client = genai.Client(api_key=API_KEY)
 
 system_instruction = """
 You are an expert university Assignment Assistant.
